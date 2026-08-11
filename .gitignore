@@ -1,0 +1,16 @@
+# Virtual Environments
+.venv/
+venv/
+ENV/
+
+# Python Caches & Build Files
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+
+# PyCharm Workspace Settings
+.idea/
+
+# Environment Variables
+.env
